@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#100f0e">
+<title>Actor portfolio</title>
+  <script type="module" crossorigin src="/actor-portfolio-site/assets/index-D5F0-G7B.js"></script>
+  <link rel="stylesheet" crossorigin href="/actor-portfolio-site/assets/index-wnZca7f6.css">
+</head>
+<body>
+<a href="#home" class="skip">Skip to main content</a>
+<header>
+<a class="logo" href="#home"></a>
+<button id="menu" aria-controls="nav" aria-expanded="false">Menu</button>
+<nav id="nav" aria-label="Main"></nav>
+<a class="contact" href="#contact">Contact <span aria-hidden="true">↗</span></a>
+</header>
+<main>
+<section id="home" tabindex="-1">
+<div id="frames"></div>
+<div id="stage" aria-hidden="true"></div>
+<div class="title">
+<div class="label" id="profession"></div>
+<h1></h1>
+<p id="tagline"></p>
+<button id="watch"><svg width="15" height="16" viewBox="0 0 15 16" aria-hidden="true"><path d="M2 1L14 8L2 15Z"/></svg>Watch Showreel</button>
+</div>
+<div class="foot">
+<a href="#about"><svg width="16" height="28" viewBox="0 0 16 28" fill="none" stroke="currentColor" aria-hidden="true"><path d="M8 1v25m-6-6 6 6 6-6"/></svg>Scroll to explore</a>
+<div class="switch">
+<span id="count" aria-live="polite"></span>
+<button aria-label="Previous portrait">←</button><button aria-label="Next portrait">→</button>
+</div>
+</div>
+</section>
+<section id="about"><img loading="lazy" alt=""><div>
+<div class="label">About</div><h2></h2><p></p><dl></dl>
+</div></section>
+<section id="reel"><div class="label">Reel</div><h2>Showreel</h2>
+<video controls playsinline preload="none" aria-label="Acting showreel" aria-describedby="description"></video>
+<p id="description"></p></section>
+<section id="credits"><div class="label">Credits</div><h2>Selected work</h2>
+<table aria-label="Selected acting credits"><thead><tr><th>Production</th><th>Role</th><th>Medium</th><th>Year</th></tr></thead><tbody></tbody></table></section>
+<section id="gallery"><div class="label">Gallery</div><h2>Portraits &amp; stills</h2><div class="grid"></div></section>
+<section id="contact"><div class="label">Contact</div><h2>Booking inquiries</h2><p></p><a id="email"></a><footer></footer></section>
+</main>
+<dialog aria-label="Gallery viewer"><button aria-label="Close">×</button><img alt=""><div class="switch"><button aria-label="Previous image">←</button><span aria-live="polite"></span><button aria-label="Next image">→</button></div></dialog>
+</body></html>
