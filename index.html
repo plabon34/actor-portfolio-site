@@ -11,8 +11,8 @@
 <meta property="og:image" content="https://plabon34.github.io/actor-portfolio-site/portrait.webp">
 <meta property="og:image:alt" content="Ethan Vale in a black coat under warm studio light">
 <meta property="og:type" content="website">
-  <script type="module" crossorigin src="/actor-portfolio-site/assets/main-uQLAT-zU.js"></script>
-  <link rel="stylesheet" crossorigin href="/actor-portfolio-site/assets/main-C-zSL7pM.css">
+  <script type="module" crossorigin src="/actor-portfolio-site/assets/main-CcfP0C0f.js"></script>
+  <link rel="stylesheet" crossorigin href="/actor-portfolio-site/assets/main-C2theotW.css">
 </head>
 <body>
 <a href="#home" class="skip">Skip to main content</a>
@@ -24,12 +24,15 @@
 <div class="label" id="profession"></div>
 <h1></h1>
 <p id="tagline"></p>
-<a id="watch" href="reel.html#play"><span class="preview"><img alt=""><svg width="15" height="16" viewBox="0 0 15 16" aria-hidden="true"><path d="M2 1L14 8L2 15Z"/></svg></span><span>Watch Showreel<small></small></span></a>
+<div class="heroActions">
+<a id="watch" href="reel.html#play"><svg width="15" height="16" viewBox="0 0 15 16" aria-hidden="true"><path d="M2 1L14 8L2 15Z"/></svg>Watch Showreel<small></small></a>
+<a class="workLink" href="credits.html">View credits <span>↗</span></a>
+</div>
 </div>
 <div class="foot">
-<a href="about.html"><svg width="16" height="28" style="transform:rotate(-90deg)" viewBox="0 0 16 28" fill="none" stroke="currentColor" aria-hidden="true"><path d="M8 1v25m-6-6 6 6 6-6"/></svg>About the actor</a>
+<div id="filmstrip" role="group" aria-label="Choose a featured photograph"></div>
 <div class="strip" role="group" aria-label="Featured photographs">
-<span id="still"></span>
+<a id="still"></a>
 <button id="prev" aria-label="Previous photograph">←</button>
 <button id="pause" aria-label="Pause slideshow"></button>
 <button id="next" aria-label="Next photograph">→</button>
